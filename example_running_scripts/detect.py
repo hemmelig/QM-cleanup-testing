@@ -2,7 +2,6 @@
 """
 This script will run the detect stage of QuakeMigrate.
 
-Author: Conor Bacon
 """
 
 # Import required modules
@@ -32,9 +31,6 @@ scn.s_onset_win = [0.2, 1.5]
 scn.time_step = 120.
 scn.decimate = [5, 5, 4]
 scn.n_cores = 12
-scn.normalise_coalescence = True
-scn.detection_threshold = 1.75
-scn.marginal_window = 2
 
 # Time period over which to run detect
 start_time = "2018-001T00:00:00.0"
